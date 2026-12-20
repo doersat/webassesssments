@@ -21,7 +21,7 @@ var MUSIC = [
     { id: 't3', title: 'Smells Like Teen Spirit', artist: 'Nirvana', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST827YC9hTCwGl8bbddCq9yz1m6xYSbhoJCOFPUQCI8Q&s' },
     { id: 't4', title: 'Imagine', artist: 'John Lennon', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLQRvwrIub73EzvrhIWpUAYp0zR-yjwZAEFN9joRA6Bg&s=10' },
     { id: 't5', title: 'Get Lucky', artist: 'Daft Punk', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP_yDvUQ6-RrEoS28jxgKKqXBcjMwiLdXFPSkzXnvx-Q&s=10' },
-    { id: 't6', title: 'Stairway to Heaven', artist: 'Led Zeppelin', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwXYeddwHAN8elKK360CBe-phJ3FdSFCzcQn-o8kxKYA&s=10' },
+    { id: 't6', title: 'Stairway to Heaven', artist: 'Led Zeppelin', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnmrIdMf2K2rbj1biuyLCMOBYmFcxmL2_45-4Lks-pJA&s=10' },
     { id: 't7', title: 'Billie Jean', artist: 'Michael Jackson', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREOvp4jNJ_VYzOpwx7EJJeP1OW1qf8JIR-Owv7qPzvKw&s=10' },
     { id: 't8', title: 'Take Five', artist: 'Dave Brubeck', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBwREzIDazPtqS6PUaGHUHlUF_mRGof5CYgID-ZLbMpQ&s=10' },
     { id: 't9', title: 'Hotel California', artist: 'Eagles', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlmdVWOaO46E8iWMh_1lULaAr9bzTHn26GXyYAt985NA&s=10' },
