@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&subset=cyrillic,latin&display=swap" rel="stylesheet">
+    <title>MyRating</title>
+</head>
+<body>
+
+    <!-- Звёзды фона -->
+    <img src="assets/images/StarYellowBig.svg" class="StarYellowBig star-1">
+    <img src="assets/images/StarPinkBig.svg" class="StarPinkBig star-2">
+    <img src="assets/images/StarPinkBig.svg" class="StarPinkBig star-3">
+    <img src="assets/images/StarPinkBig.svg" class="StarPinkBig star-4">
+    <img src="assets/images/StarYellowBig.svg" class="StarYellowBig star-5">
+    <img src="assets/images/StarPinkBig.svg" class="StarPinkBig star-6">
+    <img src="assets/images/StarPinkBig.svg" class="StarPinkBig star-7">
+    <img src="assets/images/StarPinkBig.svg" class="StarPinkBig star-8">
+    <img src="assets/images/StarYellowBig.svg" class="StarYellowBig star-9">
+    <img src="assets/images/StarPinkSmall.svg" class="StarPinkSmall star-10">
+    <img src="assets/images/StarPinkSmall.svg" class="StarPinkSmall star-11">
+    <img src="assets/images/StarPinkSmall.svg" class="StarPinkSmall star-12">
+    <img src="assets/images/StarPinkSmall.svg" class="StarPinkSmall star-13">
+    <img src="assets/images/StarPinkSmall.svg" class="StarPinkSmall star-14">
+    <img src="assets/images/StarPinkSmall.svg" class="StarPinkSmall star-15">
+    <img src="assets/images/StarPurpleSmall.svg" class="StarPurpleSmall star-16">
+    <img src="assets/images/StarPurpleSmall.svg" class="StarPurpleSmall star-17">
+    <img src="assets/images/StarPurpleSmall.svg" class="StarPurpleSmall star-18">
+    <img src="assets/images/StarGreenSmall.svg" class="StarGreenSmall star-19">
+    <img src="assets/images/StarGreenSmall.svg" class="StarGreenSmall star-20">
+    <img src="assets/images/StarGreenSmall.svg" class="StarGreenSmall star-21">
+
+    <!-- ЭКРАН АВТОРИЗАЦИИ -->
+    <div id="auth-screen" class="screen">
+        <div class="card">
+            <div class="tabs">
+                <button class="tab_btn active" id="btn-login">Вход</button>
+                <button class="tab_btn" id="btn-reg">Рег</button>
+            </div>
+            <div class="input_group">
+                <input type="text" id="input-nick" class="input" placeholder="Ник">
+                <input type="password" id="input-pass" class="input" placeholder="Пароль">
+                <input type="email" id="input-email" class="input hidden" placeholder="Почта">
+            </div>
+            <div class="button_container">
+                <button class="action_btn" id="btn-action">Войти</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ЭКРАН ДАШБОРДА -->
+    <div id="dashboard-screen" class="screen">
+        <nav class="navbar">
+            <button class="nav-btn active" data-tab="movies">Фильмы</button>
+            <button class="nav-btn" data-tab="music">Музыка</button>
+            <button class="nav-btn" data-tab="friends">Друзья</button>
+            <button class="nav-btn" data-tab="profile">Профиль</button>
+            <button class="nav-btn" data-tab="feed">Лента</button>
+        </nav>
+
+        <div class="layout">
+            <aside class="sidebar">
+                <div class="profile-card">
+                    <h3 class="card-title">Твой профиль</h3>
+                    <div class="avatar-wrapper">
+                        <div class="avatar" id="sidebar-avatar"></div>
+                        <div class="online-indicator online" id="online-status"></div>
+                    </div>
+                    <p class="nickname" id="sidebar-nick">@Ник</p>
+                    <p class="status-text" id="sidebar-status"></p>
+                    <button class="edit-btn" id="btn-edit-profile">✎ Редак</button>
+                </div>
+
+                <div class="library-card">
+                    <h3 class="card-title">Твоя библиотека</h3>
+                    <div class="stat-box"><span class="stat-number" id="count-friends">0</span><span class="stat-label">Друзей</span></div>
+                    <div class="stat-box"><span class="stat-number" id="count-movies">0</span><span class="stat-label">Оценок фильмов</span></div>
+                    <div class="stat-box"><span class="stat-number" id="count-music">0</span><span class="stat-label">Оценок музыки</span></div>
+                </div>
+            </aside>
+
+            <main class="content">
+                <section class="tab-content active" id="tab-movies">
+                    <div class="content-card">
+                        <h2 class="content-title">Оцени фильмы</h2>
+                        <div class="grid" id="movies-grid"></div>
+                    </div>
+                </section>
+
+                <section class="tab-content" id="tab-music">
+                    <div class="content-card">
+                        <h2 class="content-title">Оцени музыку</h2>
+                        <div class="grid" id="music-grid"></div>
+                    </div>
+                </section>
+
+                <section class="tab-content" id="tab-friends">
+                    <div class="content-card">
+                        <h2 class="content-title">Список Твоих Друзей</h2>
+                        <div class="add-form">
+                            <input type="text" class="add-input" id="friend-input" placeholder="Ник друга (Luna, Max, Kira)">
+                            <button class="add-btn" id="btn-add-friend">Добавить</button>
+                        </div>
+                        <div class="friends-list" id="friends-list"></div>
+                    </div>
+                </section>
+
+                <section class="tab-content" id="tab-profile">
+                    <div class="content-card profile-edit">
+                        <h2 class="content-title">Редактирование профиля</h2>
+                        <label class="form-label">Аватар (ссылка)</label>
+                        <input type="text" class="form-input" id="edit-avatar" placeholder="https://...">
+                        <label class="form-label">Ник</label>
+                        <input type="text" class="form-input" id="edit-nick" placeholder="Ник">
+                        <label class="form-label">Статус</label>
+                        <input type="text" class="form-input" id="edit-status" placeholder="Что делаешь?">
+                        <label class="form-label">О себе</label>
+                        <textarea class="form-textarea" id="edit-about" placeholder="О себе"></textarea>
+                        <label class="form-label">Цитата</label>
+                        <input type="text" class="form-input" id="edit-quote" placeholder="Цитата">
+                        <label class="form-label">Онлайн</label>
+                        <button class="toggle-btn" id="btn-online">Переключить статус</button>
+                        <button class="save-btn" id="btn-save-profile">Сохранить</button>
+                    </div>
+                </section>
+
+                <section class="tab-content" id="tab-feed">
+                    <div class="content-card">
+                        <h2 class="content-title">Твоя Лента</h2>
+                        <div class="feed-list" id="feed-list"></div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+        <!-- МОДАЛКА ОТЗЫВА -->
+    <div id="review-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close" id="btn-modal-close">✕</button>
+            <h3 class="modal-title" id="modal-title">Название</h3>
+            <p class="modal-subtitle" id="modal-subtitle"></p>
+
+            <div class="modal-stars" id="modal-stars"></div>
+
+            <label class="modal-label">Мнение (коротко)</label>
+            <input type="text" class="modal-input" id="modal-opinion" placeholder="шедевр, скучно, надо пересмотреть...">
+
+            <label class="modal-label">Отзыв</label>
+            <textarea class="modal-textarea" id="modal-review" placeholder="Что думаешь об этом?"></textarea>
+
+            <div class="modal-buttons">
+                <button class="modal-btn delete" id="btn-delete-review">Удалить</button>
+                <button class="modal-btn cancel" id="btn-cancel-review">Отмена</button>
+                <button class="modal-btn save" id="btn-save-review">Сохранить</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/myscript.js"></script>
+</body>
+</html>
+
