@@ -22,12 +22,12 @@ var MUSIC = [
     { id: 't4', title: 'Imagine', artist: 'John Lennon', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLQRvwrIub73EzvrhIWpUAYp0zR-yjwZAEFN9joRA6Bg&s=10' },
     { id: 't5', title: 'Get Lucky', artist: 'Daft Punk', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP_yDvUQ6-RrEoS28jxgKKqXBcjMwiLdXFPSkzXnvx-Q&s=10' },
     { id: 't6', title: 'Stairway to Heaven', artist: 'Led Zeppelin', poster: 'https://www.google.com/imgres?q=Stairway%20to%20Heaven%20j%2Ckj%3Brf%20gtcyb&imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fru%2Fc%2Fc7%2FLed_zeppelin_IV_front.jpg%3Futm_source%3Dru.wikipedia.org%26utm_campaign%3Dindex%26utm_content%3Doriginal&imgrefurl=https%3A%2F%2Fru.wikipedia.org%2Fwiki%2FStairway_to_Heaven&docid=lijiOeyBeXbg5M&tbnid=MN5sPPth_u5YbM&vet=12ahUKEwjSl9qVt-GYAxVHUlUIHZnGADoQnPAOegQIKhAA..i&w=600&h=600&hcb=2&ved=2ahUKEwjSl9qVt-GYAxVHUlUIHZnGADoQnPAOegQIKhAA' },
-    { id: 't7', title: 'Billie Jean', artist: 'Michael Jackson', poster: 'https://i.scdn.co/image/ab67616d0000b2736b6b6b6b6b6b6b6b6b6b6b6b' },
-    { id: 't8', title: 'Take Five', artist: 'Dave Brubeck', poster: 'https://i.scdn.co/image/ab67616d0000b2737c7c7c7c7c7c7c7c7c7c7c7c' },
-    { id: 't9', title: 'Hotel California', artist: 'Eagles', poster: 'https://i.scdn.co/image/ab67616d0000b2738d8d8d8d8d8d8d8d8d8d8d8d' },
-    { id: 't10', title: 'Sweet Child O Mine', artist: 'Guns N Roses', poster: 'https://i.scdn.co/image/ab67616d0000b2739e9e9e9e9e9e9e9e9e9e9e9e' },
-    { id: 't11', title: 'Like a Rolling Stone', artist: 'Bob Dylan', poster: 'https://i.scdn.co/image/ab67616d0000b273afafafafafafafafafafafafaf' },
-    { id: 't12', title: 'Purple Rain', artist: 'Prince', poster: 'https://i.scdn.co/image/ab67616d0000b273b0b0b0b0b0b0b0b0b0b0b0b0' }
+    { id: 't7', title: 'Billie Jean', artist: 'Michael Jackson', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREOvp4jNJ_VYzOpwx7EJJeP1OW1qf8JIR-Owv7qPzvKw&s=10' },
+    { id: 't8', title: 'Take Five', artist: 'Dave Brubeck', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBwREzIDazPtqS6PUaGHUHlUF_mRGof5CYgID-ZLbMpQ&s=10' },
+    { id: 't9', title: 'Hotel California', artist: 'Eagles', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlmdVWOaO46E8iWMh_1lULaAr9bzTHn26GXyYAt985NA&s=10' },
+    { id: 't10', title: 'Sweet Child O Mine', artist: 'Guns N Roses', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_DR2IPtKMFw2Di-gNMMtuT2CGdd7gxY-oifM5qNFUfw&s=10' },
+    { id: 't11', title: 'Like a Rolling Stone', artist: 'Bob Dylan', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMOz_Ps7KB8ZurNNLCZ-NSuLvFeyM__C6HB4RzoAOP-w&s=10' },
+    { id: 't12', title: 'Purple Rain', artist: 'Prince', poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9pUBuUEUHnM9_tsljbThyYhR1ROpJiTxTSHbpzvWSfw&s=10' }
 ];
 
 // ===== ДЕМО-ПОЛЬЗОВАТЕЛИ =====
